@@ -1,63 +1,357 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mon_cv</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OKE Sourou Siracide — Développeur Back-End</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Epilogue:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Mon CV</h1>
-        <p>Découvrez ici mes compétences et mon parcours académique.</p>
-    </header>
 
-<section class="description">
-        <img src="" alt="">
-        <div class="">
-            <h2>Description</h2>
-            
-            <h3>OKE Sourou Siracide</h3>
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="logo">&lt;<span>OKE</span>.dev /&gt;</div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#projects">projets</a></li>
+      <li><a href="#experience">exp.</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <div class="dot"></div>
+      Disponible
+    </div>
+  </nav>
 
-            <p>
-                Né le 06 octobre 2007, je suis une personne sérieuse, motivée et dynamique, avec une forte capacité d’apprentissage. Curieux et impliqué, j’aime progresser, développer de nouvelles compétences et m’investir pleinement dans les missions qui me sont confiées.
-            </p>
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-eyebrow">Développeur Back-End &amp; Architecte Logiciel</div>
+    <h1 class="hero-name">
+      <span class="first">Sourou<br></span>
+      <span class="last">Siracide</span>
+    </h1>
+    <div class="hero-title">
+      Python · MySQL · API REST · <span>Bénin 🇧🇯</span>
+    </div>
+    <p class="hero-bio">
+      Jeune développeur back-end passionné, spécialisé en Python, avec une solide maîtrise
+      des bases de données MySQL et de la conception d'API REST. Rigoureux, analytique et
+      autonome — je transforme rapidement les idées en solutions techniques efficaces.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">Voir mes projets</a>
+      <a href="#contact" class="btn-ghost">Me contacter</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Projets réalisés</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Langues parlées</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Technologies</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="alt-bg">
+    <div class="sec-label">01. À propos</div>
+    <h2 class="sec-title">Qui suis-je ?</h2>
+    <div class="about-grid">
+
+      <!-- Carte info -->
+      <div class="about-card">
+        <div class="about-card-header">
+          <div class="avatar">OS</div>
+          <div>
+            <div class="about-card-name">OKE Sourou Siracide</div>
+            <div class="about-card-role">Dév. Back-End · Bénin</div>
+          </div>
         </div>
-    </section>
+        <div class="about-card-body">
+          <div class="info-row">
+            <span class="info-key">Email</span>
+            <span class="info-val">
+              <a href="mailto:siracideoke@gmail.com">siracideoke@gmail.com</a>
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Tél. 1</span>
+            <span class="info-val">(+229) 01 95 46 92 16</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Tél. 2</span>
+            <span class="info-val">(+229) 01 92 72 97 10</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Localisation</span>
+            <span class="info-val">Bénin 🇧🇯</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Formation</span>
+            <span class="info-val">Licence LIIRT — ESGIS</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Statut</span>
+            <span class="info-val" style="color: var(--green);">● Disponible</span>
+          </div>
 
-    <section>
-        <h1>Formartions
-            <ul>
-                <li>Baccalauréat Série C <br>Complexe Scolaire Saint Georges<br>Année d’obtention : 2024</li>
-                <li>Formation en Programmation et Architecture Logicielle <br>Esgis Bénin <br>Autoformation + projets personnel <br>2024 – Présent <br>– Apprentissage des bases solides de la programmation <br>– Développement d’applications et de sites web <br>– Initiation à l’architecture logicielle, aux bonnes pratiques de conception et au développement structuré</li>
+          <!-- Langues -->
+          <div class="skills-group" style="margin-top: 1.5rem;">
+            <div class="skills-group-title">Langues</div>
+            <div class="lang-list">
+              <div class="lang-item">
+                <span class="lang-name">Français</span>
+                <span class="lang-level">Courant</span>
+              </div>
+              <div class="lang-item">
+                <span class="lang-name">Anglais</span>
+                <span class="lang-level">Technique</span>
+              </div>
+              <div class="lang-item">
+                <span class="lang-name">Fon</span>
+                <span class="lang-level">Natif</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intérêts -->
+          <div class="skills-group" style="margin-top: 1.5rem;">
+            <div class="skills-group-title">Intérêts</div>
+            <div class="skills-wrap" style="margin-top: 0.6rem;">
+              <span class="skill-pill">Programmation</span>
+              <span class="skill-pill">Animés &amp; Manga</span>
+              <span class="skill-pill">Jeux de stratégie</span>
+              <span class="skill-pill">Musique</span>
+              <span class="skill-pill">Culture japonaise</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Texte & compétences -->
+      <div class="about-content">
+        <p>
+          Passionné par le développement back-end, je suis spécialisé en
+          <span class="highlight">Python</span> et dans la conception d'architectures API robustes.
+          J'ai une approche analytique et rigoureuse qui me permet de transformer rapidement
+          des idées complexes en solutions concrètes et maintenables.
+        </p>
+        <p>
+          Trilingue (français, anglais, fon), je suis à l'aise pour évoluer dans des
+          environnements techniques exigeants et internationaux. Ma vision à long terme :
+          m'orienter vers l'ingénierie en
+          <span class="highlight">robotique et mécatronique</span>, en m'appuyant sur
+          mes bases solides en logiciel et systèmes embarqués.
+        </p>
+
+        <div class="skills-section">
+          <div class="skills-group">
+            <div class="skills-group-title">Langages</div>
+            <div class="skills-wrap">
+              <span class="skill-pill l4">Python ★★★★</span>
+              <span class="skill-pill l4">HTML / CSS ★★★★</span>
+              <span class="skill-pill l2">PHP ★★</span>
+              <span class="skill-pill l2">JavaScript ★★</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <div class="skills-group-title">Bases de données</div>
+            <div class="skills-wrap">
+              <span class="skill-pill l4">MySQL ★★★★</span>
+              <span class="skill-pill l4">SQLite ★★★★</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <div class="skills-group-title">Outils &amp; DevOps</div>
+            <div class="skills-wrap">
+              <span class="skill-pill l4">Git / GitHub ★★★★</span>
+              <span class="skill-pill l4">API REST ★★★★</span>
+              <span class="skill-pill l3">Postman ★★★</span>
+              <span class="skill-pill l3">Linux ★★★</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="sec-label">02. Projets</div>
+    <h2 class="sec-title">Ce que j'ai construit</h2>
+    <div class="projects-grid">
+
+      <div class="proj-card">
+        <div class="proj-header">
+          <div class="proj-icon">🚌</div>
+          <div class="proj-tags">
+            <span class="proj-tag">PHP</span>
+            <span class="proj-tag">MySQL</span>
+            <span class="proj-tag">API REST</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-title">API de Gestion de Transport</div>
+          <p class="proj-desc">
+            API REST complète pour la gestion d'un réseau de bus. Gestion des utilisateurs,
+            compagnies, véhicules et réservations avec système de tracking et rôles
+            (ADMIN, CUSTOMER, AGENT).
+          </p>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">↗ Code source</a>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-header">
+          <div class="proj-icon">🛒</div>
+          <div class="proj-tags">
+            <span class="proj-tag">HTML/CSS</span>
+            <span class="proj-tag">JavaScript</span>
+            <span class="proj-tag">PHP</span>
+            <span class="proj-tag">MySQL</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-title">Fruits Market — E-commerce</div>
+          <p class="proj-desc">
+            Site de vente de fruits en ligne avec interface utilisateur responsive,
+            gestion du panier d'achat et backend PHP connecté à une base de données MySQL.
+          </p>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">↗ Code source</a>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-header">
+          <div class="proj-icon">🐍</div>
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">Data</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-title">Scripts Python — Logique Applicative</div>
+          <p class="proj-desc">
+            Collection de scripts Python pour la gestion et le traitement de données.
+            Utilisation d'environnements virtuels et de modules structurés suivant
+            les bonnes pratiques.
+          </p>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">↗ Code source</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="alt-bg">
+    <div class="sec-label">03. Parcours</div>
+    <h2 class="sec-title">Expérience &amp; Formation</h2>
+
+    <div class="exp-grid">
+
+      <!-- Expérience -->
+      <div>
+        <div class="exp-col-title">Expérience</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date">2023 – 2024</div>
+            <div class="tl-role">Chef de Groupe — Développement Web</div>
+            <div class="tl-org">Projets Académiques Collaboratifs</div>
+            <ul class="tl-list">
+              <li>Coordination d'une équipe de développeurs sur plusieurs projets</li>
+              <li>Répartition et suivi des tâches techniques</li>
+              <li>Participation active au développement et au débogage</li>
             </ul>
-        </h1>
-    </section>
-    
-    <section>
-        <h2>Compétences</h2>
-        <ul>
-            <li>Programmation : HTML, CSS, JavaScript, Python, PHP (bases)</li>
-            <li>Développement Web : création de pages web, structuration de composants, responsive design</li>
-            <li>Architecture Logicielle (en formation) : principes de conception, organisation du code, bonnes pratiques</li>
-            <li>Git & GitHub : création de branches, commits, merges, push, travail en équipe</li>
-            <li>Base de données : MySQL (modélisation, requêtes simples)</li>
-            <li>Analyse & Résolution de problèmes : logique, mathématiques, structuration des idées</li>
-            <li> Outils : VS Code, Git Bash, Postman, navigateur DevTools, Netbeen, Oracle, Xamp</li>
-            <li>Esprit d’équipe : communication, autonomie, capacité d’apprentissage rapide</li>
-    </section>
+          </div>
+        </div>
+      </div>
 
-    <section>
-        <h2>Associations</h2>
-        <ul>
-            <li>Membre actif de communautés de développeurs en ligne <br>Participation à des forums et groupes d’apprentissage en programmation et technologies.</li>
-            <li>Participation à des projets collaboratifs étudiants <br>Contribution à des travaux de groupe en développement web et en architecture logicielle.</li>
-            <li>Engagement dans des activités scolaires et parascolaires <br>Implication dans des projets scientifiques et technologiques au sein du lycée et de l’université.</li>
-        </ul>
-    </section>
+      <!-- Formation -->
+      <div>
+        <div class="exp-col-title">Formation</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date">Oct. 2024 – En cours</div>
+            <div class="tl-role">Licence en Informatique (LIIRT)</div>
+            <div class="tl-org">ESGIS — École Supérieure de Gestion d'Informatique et de Sciences</div>
+            <p class="tl-desc">Réseaux informatiques, modèle OSI, TCP/IP, adressage IP, routage, systèmes Linux.</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">Sept. 2019 – Juin 2024</div>
+            <div class="tl-role">Baccalauréat</div>
+            <div class="tl-org">CS Saint Georges</div>
+            <p class="tl-desc">Mathématiques, Physique, Sciences de l'ingénieur.</p>
+          </div>
+        </div>
+      </div>
 
-    <footer>
-        <p>© 2025</p>
-    </footer>
+    </div>
+  </section>
+
+  <!-- ── OBJECTIF ── -->
+  <section id="objectif">
+    <div class="sec-label">04. Vision</div>
+    <h2 class="sec-title">Objectifs professionnels</h2>
+    <div class="objectif-box">
+      <p>
+        Intégrer une structure innovante pour contribuer à des projets techniques ambitieux.
+        À terme, orienter ma carrière vers
+        <strong>l'ingénierie en robotique et mécatronique</strong>, en m'appuyant sur
+        une solide base en développement logiciel et en systèmes embarqués.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="contact-section">
+    <div class="sec-label">05. Contact</div>
+    <h2 class="sec-title">Travaillons ensemble</h2>
+    <div class="contact-inner">
+      <p>
+        Tu as un projet, une opportunité ou une idée à développer ? Je suis disponible
+        et je réponds rapidement. N'hésite pas à me contacter par le moyen qui te convient.
+      </p>
+      <div class="contact-grid">
+        <a href="mailto:siracideoke@gmail.com" class="contact-card">
+          <span class="contact-card-label">Email</span>
+          <span class="contact-card-val">siracideoke@gmail.com</span>
+        </a>
+        <a href="tel:+22901954692 16" class="contact-card">
+          <span class="contact-card-label">Téléphone 1</span>
+          <span class="contact-card-val">(+229) 01 95 46 92 16</span>
+        </a>
+        <a href="tel:+22901927297 10" class="contact-card">
+          <span class="contact-card-label">Téléphone 2</span>
+          <span class="contact-card-val">(+229) 01 92 72 97 10</span>
+        </a>
+        <a href="#" class="contact-card">
+          <span class="contact-card-label">GitHub</span>
+          <span class="contact-card-val">github.com/siracide</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>&lt;<span>OKE Sourou Siracide</span> /&gt; — 2025</p>
+    <p>Bénin 🇧🇯 · Fait avec passion </p>
+  </footer>
+
 </body>
 </html>
