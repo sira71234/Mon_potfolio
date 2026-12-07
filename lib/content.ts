@@ -47,7 +47,7 @@ export const about = {
   ],
   facts: [
     { label: "Localisation", value: "Bénin" },
-    { label: "Formation", value: "Licence LIIRT — ESGIS" },
+    { label: "Formation", value: "Licence 3 (LIIRT) — ESGIS" },
     { label: "Spécialité", value: "Back-End · API · DevOps" },
     { label: "Statut", value: "Disponible", highlight: true },
   ],
@@ -239,7 +239,7 @@ export const experience: JourneyItem[] = [
 export const education: JourneyItem[] = [
   {
     date: "Oct. 2024 — En cours",
-    role: "Licence en informatique (LIIRT)",
+    role: "Licence en informatique (LIIRT) — 3ᵉ année",
     org: "ESGIS — École Supérieure de Gestion d'Informatique et de Sciences",
     description:
       "Réseaux informatiques, modèle OSI, TCP/IP, adressage IP, routage et systèmes Linux.",
