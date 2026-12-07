@@ -54,54 +54,59 @@ export const about = {
   languages: [
     { name: "Français", level: "Courant" },
     { name: "Anglais", level: "Technique" },
-    { name: "Fon", level: "Langue maternelle" },
+    { name: "Fon", level: "Natif" },
   ],
 };
 
 export type SkillGroup = {
   title: string;
   summary: string;
-  skills: { name: string; level?: string }[];
+  skills: string[];
 };
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Back-End & API",
-    summary: "Conception d'API REST, logique métier, gestion des rôles et des accès.",
+    title: "Langages",
+    summary:
+      "Du script Python à la page web : un socle large, du back-end au front-end, jusqu'aux scripts Shell.",
     skills: [
-      { name: "Python", level: "Avancé" },
-      { name: "API REST", level: "Avancé" },
-      { name: "Laravel", level: "Intermédiaire" },
-      { name: "PHP", level: "Intermédiaire" },
-      { name: "Django", level: "Notions" },
+      "Python",
+      "PHP",
+      "JavaScript",
+      "HTML / CSS",
+      "Java",
+      "C",
+      "XML",
+      "Shell",
     ],
   },
   {
-    title: "Bases de données",
-    summary: "Modélisation relationnelle, requêtes efficaces et intégrité des données.",
-    skills: [
-      { name: "MySQL", level: "Avancé" },
-      { name: "SQLite", level: "Avancé" },
-    ],
+    title: "Base de données",
+    summary:
+      "Le relationnel au centre du travail : modélisation, requêtes et intégrité des données.",
+    skills: ["MySQL", "SQLite", "PostgreSQL"],
   },
   {
     title: "Outils & DevOps",
-    summary: "Versionnage, environnements Linux et recette d'API — la base d'un flux de travail propre et reproductible.",
+    summary:
+      "De la conception (UML, Merise) au versionnage, aux tests d'API et au conteneur avec Docker.",
     skills: [
-      { name: "Git / GitHub", level: "Avancé" },
-      { name: "Linux", level: "Intermédiaire" },
-      { name: "Postman", level: "Intermédiaire" },
+      "API REST",
+      "Linux",
+      "Postman",
+      "GitLab",
+      "GitHub",
+      "Docker",
+      "UML",
+      "Merise",
+      "Excel",
     ],
   },
   {
-    title: "Front-End",
-    summary: "Interfaces responsives et lisibles qui consomment les API de façon propre.",
-    skills: [
-      { name: "HTML / CSS", level: "Avancé" },
-      { name: "React", level: "Intermédiaire" },
-      { name: "JavaScript", level: "Intermédiaire" },
-      { name: "Tailwind CSS", level: "Notions" },
-    ],
+    title: "Frameworks",
+    summary:
+      "Frameworks web et mobile pour construire des applications complètes, du back-end aux interfaces.",
+    skills: ["Laravel", "React", "Django", "Flutter"],
   },
 ];
 

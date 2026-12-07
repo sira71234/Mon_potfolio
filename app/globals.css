@@ -567,13 +567,6 @@ a {
   font-size: 0.86rem;
   font-weight: 600;
 }
-.skill-tag .lvl {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--accent);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
 @media (max-width: 760px) {
   .skills-grid {
     grid-template-columns: 1fr;

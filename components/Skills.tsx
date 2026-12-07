@@ -13,7 +13,7 @@ export default function Skills() {
               Un socle back-end, <span className="serif-i">une culture DevOps.</span>
             </>
           }
-          intro="Pas d'étoiles ni de pourcentages inventés : chaque compétence est présentée avec ce qu'elle permet concrètement de réaliser."
+          intro="Les compétences que j'ai développées, regroupées par domaine — ce sont les projets qui parlent le mieux du reste."
         />
 
         <div className="skills-grid">
@@ -24,11 +24,8 @@ export default function Skills() {
                 <p>{group.summary}</p>
                 <div className="skill-tags">
                   {group.skills.map((skill) => (
-                    <span className="skill-tag" key={skill.name}>
-                      {skill.name}
-                      {skill.level ? (
-                        <span className="lvl">{skill.level}</span>
-                      ) : null}
+                    <span className="skill-tag" key={skill}>
+                      {skill}
                     </span>
                   ))}
                 </div>
